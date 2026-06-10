@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>팀플 성향 분석</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="home" class="home-page">
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="../assets/video/group-project-video.mp4" type="video/mp4">
+  </video>
+  <div class="video-dim"></div>
+
+  <header class="site-nav glass-nav">
+    <a class="brand" href="../main/index.html">TEAM ROLE</a>
+    <nav>
+      <a href="../about/index.html">소개</a>
+      <a href="../quiz/index.html">검사</a>
+      <a href="../team-balance/index.html">팀 밸런스</a>
+    </nav>
+  </header>
+
+  <main class="home-hero home-hero-simple">
+    <section class="hero-copy">
+      <span class="eyebrow">TEAM PROJECT PERSONALITY TEST</span>
+      <h1>나에게 맞는<br>팀플 역할을 찾아보세요</h1>
+      <p>
+        간단한 12개 질문으로 기획형, 발표형, 정리형, 실행형 중
+        나와 팀원에게 어울리는 역할을 추천합니다.
+      </p>
+
+      <div class="home-form">
+        <label for="teamSize">팀원 수</label>
+        <div class="input-row">
+          <input type="number" id="teamSize" min="1" max="10" placeholder="예: 4">
+          <button id="startBtn" class="btn btn-primary">성향 테스트하기</button>
+        </div>
+        <small>1명부터 10명까지 입력할 수 있습니다.</small>
+      </div>
+
+      <div class="hero-links">
+        <a href="../about/index.html">서비스 소개 보기</a>
+        <a href="../team-balance/index.html">저장된 팀 결과 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

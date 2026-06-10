@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>성향 검사</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="quiz" class="quiz-page">
+  <header class="site-nav page-nav dark-nav">
+    <a class="brand" href="../main/index.html">TEAM ROLE</a>
+    <nav>
+      <a href="../about/index.html">소개</a>
+      <a href="../quiz/index.html" class="active">검사</a>
+      <a href="../team-balance/index.html">팀 밸런스</a>
+    </nav>
+  </header>
+
+  <main class="quiz-wrap">
+    <section id="memberIntro" class="intro-card">
+      <span class="eyebrow green">START TEST</span>
+      <h1>검사할 팀원 정보를 입력해주세요</h1>
+      <p id="memberCountText">팀원 결과를 순서대로 저장합니다.</p>
+      <div class="input-row stacked">
+        <input type="text" id="memberName" placeholder="팀원 이름 입력">
+        <button id="memberStartBtn" class="btn btn-primary">질문 시작</button>
+      </div>
+      <a class="text-link" href="../main/index.html">팀원 수 다시 입력하기</a>
+    </section>
+
+    <section id="quizBox" class="quiz-shell hidden">
+      <div class="quiz-panel">
+        <div class="quiz-head">
+          <span id="currentMemberLabel">1번 팀원</span>
+          <strong id="questionNumber">1 / 12</strong>
+        </div>
+        <div class="progress"><div id="progressFill"></div></div>
+        <h1 id="questionText">질문</h1>
+        <div id="choiceList" class="choice-list"></div>
+        <p id="quizMessage" class="message"></p>
+        <div class="button-row">
+          <button id="prevBtn" class="btn btn-outline-light">이전</button>
+          <button id="nextBtn" class="btn btn-primary">다음</button>
+        </div>
+      </div>
+      <div class="quiz-image-card">
+        <img id="quizImage" src="../assets/images/image-01.jpg" alt="팀플 이미지">
+        <div class="image-caption">
+          <strong>한 번에 한 질문씩</strong>
+          <span>선택한 답변에 따라 역할 점수가 올라갑니다.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

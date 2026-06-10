@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>검사 결과</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* 결과 페이지 오른쪽 이미지를 제거하고 결과 카드가 전체 너비를 사용하도록 조정 */
+    .result-hero {
+      grid-template-columns: 1fr;
+    }
+
+    .result-box {
+      min-height: 320px;
+    }
+  </style>
+</head>
+<body data-page="result" class="result-page green-content-page">
+  <header class="site-nav page-nav dark-nav">
+    <a class="brand" href="../main/index.html">TEAM ROLE</a>
+    <nav>
+      <a href="../about/index.html">소개</a>
+      <a href="../quiz/index.html">검사</a>
+      <a href="../team-balance/index.html">팀 밸런스</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <section id="resultEmpty" class="intro-card hidden">
+      <span class="eyebrow green">NO RESULT</span>
+      <h1>아직 검사 결과가 없습니다</h1>
+      <p>먼저 성향 검사를 완료하면 결과가 이곳에 표시됩니다.</p>
+      <a class="btn btn-primary" href="../quiz/index.html">검사하러 가기</a>
+    </section>
+
+    <section id="resultContent" class="hidden">
+      <div class="result-hero">
+        <div class="result-box">
+          <span id="resultName" class="result-title">당신의 팀플 유형은</span>
+          <h1 id="resultType">실행형</h1>
+          <p id="resultDesc">아이디어를 현실로 만드는 추진가</p>
+        </div>
+      </div>
+
+      <section class="analysis-grid">
+        <article class="analysis-card large">
+          <h2>성향 비율 분석</h2>
+          <div class="result-visual-row">
+            <div id="resultDonut" class="donut"></div>
+            <div id="scoreBars" class="score-bars"></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card-grid result-cards">
+        <article>
+          <h3>장점</h3>
+          <ul id="strengthList"></ul>
+        </article>
+        <article>
+          <h3>주의점</h3>
+          <ul id="weaknessList"></ul>
+        </article>
+        <article>
+          <h3>팀플 팁</h3>
+          <ul id="tipList"></ul>
+        </article>
+      </section>
+
+      <div id="resultActions" class="button-row center"></div>
+    </section>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

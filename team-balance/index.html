@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>팀 밸런스</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="balance" class="balance-page">
+  <header class="site-nav balance-nav">
+    <a class="brand" href="../main/index.html">TEAM ROLE</a>
+    <nav>
+      <a href="../about/index.html">소개</a>
+      <a href="../quiz/index.html">검사</a>
+      <a href="../team-balance/index.html" class="active">팀 밸런스</a>
+    </nav>
+  </header>
+
+  <main class="balance-container">
+    <section id="balanceEmpty" class="balance-empty hidden">
+      <div class="header-tag">TEAM BALANCE</div>
+      <h1>팀 밸런스 분석</h1>
+      <p>아직 저장된 팀원 결과가 없습니다.<br>성향 검사를 완료하면 이곳에 팀 역할 분포가 표시됩니다.</p>
+      <div class="button-row center">
+        <a href="../quiz/index.html" class="btn btn-primary">검사 시작</a>
+        <button id="demoBtn" class="btn btn-outline-light">데모 데이터 보기</button>
+      </div>
+    </section>
+
+    <section id="balanceContent" class="hidden">
+      <header class="balance-header">
+        <div class="header-tag">TEAM BALANCE</div>
+        <h1>팀 밸런스 분석</h1>
+        <p id="balanceSummary">팀원들의 성향 분석 결과</p>
+      </header>
+
+      <section id="summaryGrid" class="summary-bar"></section>
+
+      <p class="section-title">팀원별 유형</p>
+      <section id="memberCards" class="members-grid"></section>
+
+      <p class="section-title">역할 분포 시각화</p>
+      <section class="charts-grid">
+        <article class="chart-box">
+          <h3>Role Ratio</h3>
+          <div id="teamDonut" class="donut dark"></div>
+        </article>
+        <article class="chart-box">
+          <h3>Role Count</h3>
+          <div id="roleBars" class="role-bars"></div>
+        </article>
+      </section>
+
+      <p class="section-title">밸런스 분석</p>
+      <section id="balanceGuide" class="balance-box"></section>
+
+      <div class="button-row center">
+        <a id="addMemberBtn" class="btn btn-secondary" href="../quiz/index.html">팀원 추가 검사</a>
+        <a class="btn btn-secondary" href="../result/index.html">최근 결과 보기</a>
+        <button id="clearDataBtn" class="btn btn-secondary">데이터 초기화</button>
+        <a class="btn btn-primary" href="../main/index.html">처음으로</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
